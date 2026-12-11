@@ -15,9 +15,13 @@ module "eks" {
 
   # Since module v21 EKS no longer bootstraps these networking add-ons by
   # default, so they must be managed explicitly or nodes never become Ready.
+  # vpc-cni and kube-proxy are created before the node groups; coredns needs
+  # running nodes and kube-proxy (to reach the API server), so it comes last.
   addons = {
-    coredns    = {}
-    kube-proxy = {}
+    coredns = {}
+    kube-proxy = {
+      before_compute = true
+    }
     vpc-cni = {
       before_compute = true
     }
