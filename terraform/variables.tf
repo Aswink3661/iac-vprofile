@@ -1,11 +1,11 @@
 variable "region" {
-  description = "AWS region"
+  description = "AWS region (Asia Pacific - Hyderabad)"
   type        = string
-  default     = "us-east-2"
+  default     = "ap-south-2"
 }
 
 variable "clusterName" {
   description = "Name of the EKS cluster"
   type        = string
-  default     = "kitops-eks"
+  default     = "vprofile-action"
 }

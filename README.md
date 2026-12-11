@@ -3,7 +3,10 @@
 ## Maintain vpc & eks with terraform for vprofile project
 
 ## Tools required
-Terraform version 1.6.3
+Terraform version 1.17.3
+
+## Region
+AWS Asia Pacific (Hyderabad) - `ap-south-2`
 
 ### Steps
 * terraform init
